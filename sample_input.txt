@@ -1,0 +1,27 @@
+Cairo Center
+SH001
+Laptop
+3
+80
+Cairo
+Tahrir Street
+15
+SH002
+Mobile Phone
+2
+60
+Giza
+Nasr Street
+22
+30
+SH003
+Television
+8
+120
+Cairo
+Corniche Street
+7
+Germany
+100
+SH001
+SH002
